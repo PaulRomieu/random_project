@@ -1,0 +1,9 @@
+{
+  "games": 20000,
+  "winning_score": 200,
+  "verbose": false,
+  "players": [
+    {"name": "Simple_28", "strategy": "Simple", "params": {"score_threshold": 28, "card_threshold": 7}},
+    {"name": "Simple_27", "strategy": "Simple", "params": {"score_threshold": 30, "card_threshold": 7}},
+    {"name": "Optimized neutral (2.0)", "strategy": "OptimizedEV", "params": {"base_risk": 2.0}}  ]
+}

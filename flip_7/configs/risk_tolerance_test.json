@@ -1,0 +1,8 @@
+{
+  "games": 1000,
+  "players": [
+    {"name": "Aggressive (1.0)", "strategy": "OptimizedEV", "params": {"base_risk": 1.0}},
+    {"name": "Neutral (2.0)", "strategy": "OptimizedEV", "params": {"base_risk": 2.0}},
+    {"name": "Conservative (3.0)", "strategy": "OptimizedEV", "params": {"base_risk": 3.0}}
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "games": 10000,
+  "winning_score": 200,
+  "players": [
+    {"name": "Simple_20", "strategy": "Simple", "params": {"score_threshold": 20}, "card_threshold": 7},
+    {"name": "Simple_22", "strategy": "Simple", "params": {"score_threshold": 22}, "card_threshold": 7},
+    {"name": "Simple_24", "strategy": "Simple", "params": {"score_threshold": 24}, "card_threshold": 7},
+    {"name": "Simple_26", "strategy": "Simple", "params": {"score_threshold": 26}, "card_threshold": 7},
+    {"name": "Simple_27", "strategy": "Simple", "params": {"score_threshold": 27}, "card_threshold": 7},
+    {"name": "Simple_28", "strategy": "Simple", "params": {"score_threshold": 28}, "card_threshold": 7},
+    {"name": "Simple_30", "strategy": "Simple", "params": {"score_threshold": 30}, "card_threshold": 7},
+    {"name": "Simple_32", "strategy": "Simple", "params": {"score_threshold": 32}, "card_threshold": 7},
+    {"name": "Simple_34", "strategy": "Simple", "params": {"score_threshold": 34}, "card_threshold": 7},
+    {"name": "Simple_36", "strategy": "Simple", "params": {"score_threshold": 36}, "card_threshold": 7},
+    {"name": "Simple_38", "strategy": "Simple", "params": {"score_threshold": 38}, "card_threshold": 7}
+  ]
+}

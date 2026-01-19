@@ -1,0 +1,20 @@
+{
+  "games": 10000,
+  "winning_score": 200,
+  "players": [
+    {"name": "Optimized Conservative (2.0)", "strategy": "OptimizedEV", "params": {"base_risk": 2.0}},
+    {"name": "Optimized Cautious (2.5)", "strategy": "OptimizedEV", "params": {"base_risk": 2.5}},
+    {"name": "Optimized Aggressive (1.5)", "strategy": "OptimizedEV", "params": {"base_risk": 1.5}},
+    {"name": "Optimized Adaptive", "strategy": "OptimizedEV", "params": {"base_risk": 2.0, "aggression_when_behind": 0.5, "caution_when_ahead": 0.5}},
+    {"name": "Simple_31", "strategy": "Simple", "params": {"score_threshold": 31, "card_threshold": 7}},
+    {"name": "Simple_28", "strategy": "Simple", "params": {"score_threshold": 28, "card_threshold": 7}},
+    {"name": "Simple_32", "strategy": "Simple", "params": {"score_threshold": 32, "card_threshold": 7}},
+    {"name": "Simple_33", "strategy": "Simple", "params": {"score_threshold": 33, "card_threshold": 7}},
+    {"name": "Simple_27", "strategy": "Simple", "params": {"score_threshold": 27, "card_threshold": 7}},
+    {"name": "Simple_29", "strategy": "Simple", "params": {"score_threshold": 29, "card_threshold": 7}},
+    {"name": "Simple_30", "strategy": "Simple", "params": {"score_threshold": 30, "card_threshold": 7}},
+    {"name": "EV Conservative (2.0)", "strategy": "EV", "params": {"risk_tolerance": 2.0}},
+    {"name": "EV Cautious (2.5)", "strategy": "EV", "params": {"risk_tolerance": 2.5}},
+    {"name": "EV Aggressive (1.5)", "strategy": "EV", "params": {"risk_tolerance": 1.5}}
+  ]
+}
